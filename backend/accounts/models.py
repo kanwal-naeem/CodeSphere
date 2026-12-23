@@ -16,6 +16,8 @@ class Profile(models.Model):
         related_name="profile"
     )
 
+    email_verified = models.BooleanField(default=False)
+
     role = models.CharField(
         max_length=10,
         choices=Role.choices,
